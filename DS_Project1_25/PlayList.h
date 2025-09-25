@@ -1,22 +1,7 @@
-#pragma once
-#include "PlayListNode.h"
+//
+//  PlayList.h
+//  DataStructureProject1
+//
+//  Created by 김예준 on 9/18/25.
+//
 
-class PlayList {
-private:
-	PlayListNode* head;
-	PlayListNode* cursor;
-	int count;
-	int time;
-	string data;
-
-public:
-	PlayList() {}
-	~PlayList(){}
-	void insert_node();
-	void delete_node();
-	bool empty();
-	bool full();
-	bool exist();
-	string print();
-	int run_time();
-};

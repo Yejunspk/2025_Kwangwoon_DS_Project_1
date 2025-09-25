@@ -1,11 +1,7 @@
-#include "Manager.h"
+//
+//  Main.cpp
+//  DataStructureProject1
+//
+//  Created by 김예준 on 9/18/25.
+//
 
-using namespace std;
-
-int main()
-{
-	Manager manager;
-	manager.run("command.txt"); 
-
-	return 0;
-}

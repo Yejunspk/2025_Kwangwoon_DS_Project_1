@@ -1,19 +1,7 @@
-#pragma once
-#include "TitleBSTNode.h"
+//
+//  TitleBST.h
+//  DataStructureProject1
+//
+//  Created by 김예준 on 9/18/25.
+//
 
-class TitleBST {
-private:
-	TitleBSTNode* root;
-	TitleBSTNode* parent;
-	string data;
-	TitleBSTNode* target;
-
-public:
-	TitleBST();
-	~TitleBST();
-
-	void insert();
-	void search();
-	void print();
-	void delete_node();
-};

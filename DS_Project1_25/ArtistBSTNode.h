@@ -1,27 +1,7 @@
-#pragma once
-#include "ArtistBST.h"
-#include "MusicQueueNode.h"
-#include <vector>
+//
+//  ArtistBSTNode.h
+//  DataStructureProject1
+//
+//  Created by 김예준 on 9/18/25.
+//
 
-class ArtistBSTNode {
-private:
-	string artist;
-	vector<string> title;
-	string run_time;
-	vector<int> rt; 
-	int count; 
-	ArtistBSTNode* left;
-	ArtistBSTNode* right;
-
-public:
-	ArtistBSTNode() {}
-	~ArtistBSTNode(){}
-
-	void set() {
-
-	}
-	void search() {
-
-	}
-	
-};

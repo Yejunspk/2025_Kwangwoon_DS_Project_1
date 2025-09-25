@@ -1,51 +1,7 @@
-#include "Manager.h"
-#include <string>
-#include <cstring>
-#include <fstream>
-#include <iostream>
+//
+//  Manaher.cpp
+//  DataStructureProject1
+//
+//  Created by 김예준 on 9/18/25.
+//
 
-using namespace std;
-
-Manager::Manager() {
-
-}
-
-Manager::~Manager() {
-
-}
-
-void Manager::run(const char* command) {
-	
-}
-
-void Manager::LOAD() {
-	
-}
-
-void Manager::ADD() {
-	
-}
-
-void Manager::QPOP() {
-	
-}
-
-void Manager::SEARCH() {
-	
-}
-
-void Manager::MAKEPL() {
-	
-}
-
-void Manager::PRINT() {
-	
-}
-
-void Manager::DELETE() {
-	
-}
-
-void Manager::EXIT() {
-
-}
